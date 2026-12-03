@@ -172,7 +172,7 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 <tr>
 <td width="100%" valign="top">
 
-<a href="https://ravindrassk.com"><img src="./assets/website-insights-light.jpg" alt="Explore ravindrassk.com through tech news, AI tools, fitness, and photography" width="100%" /></a>
+<a href="https://ravindrassk.com"><img src="./assets/website-insights-blue.jpg" alt="Explore ravindrassk.com through tech news, AI tools, fitness, and photography" width="100%" /></a>
 
 - [**Tech News**](https://ravindrassk.com/ssk-ai/tech-news) · Weekly AI briefings and monthly recaps.
 - [**AI Tools**](https://ravindrassk.com/ssk-ai/tools) · Compare models, estimate costs, and track retirements.
