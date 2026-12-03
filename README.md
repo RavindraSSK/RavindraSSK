@@ -164,7 +164,26 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 </tr>
 </table>
 
-> **SSK AI Hub™** — my Next.js portfolio and AI publishing platform, live at [ravindrassk.com](https://ravindrassk.com) · [source](https://github.com/RavindraSSK/ravindra-ssk-site)
+---
+
+## Explore My Website
+
+<table>
+<tr>
+<td width="100%" valign="top">
+
+<a href="https://ravindrassk.com"><img src="./assets/website-insights.jpg" alt="Explore ravindrassk.com through tech news, AI tools, fitness, and photography" width="100%" /></a>
+
+- [**Tech News**](https://ravindrassk.com/ssk-ai/tech-news) · Weekly AI briefings and monthly recaps.
+- [**AI Tools**](https://ravindrassk.com/ssk-ai/tools) · Compare models, estimate costs, and track retirements.
+- [**Fitness & Health**](https://ravindrassk.com/explore/fitness-health) · Strength training, movement, and recovery.
+- [**Photography**](https://ravindrassk.com/explore/photography) · Photo collections about light, composition, and place.
+
+[Visit ravindrassk.com](https://ravindrassk.com) · [SSK AI Hub™](https://ravindrassk.com/ssk-ai) · [Website source](https://github.com/RavindraSSK/ravindra-ssk-site)
+
+</td>
+</tr>
+</table>
 
 ---
 
