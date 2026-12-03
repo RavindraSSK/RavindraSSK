@@ -80,6 +80,9 @@ Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation
 <td width="50%" valign="top">
 
 ### UQRoute-TC
+
+<img src="./assets/projects/uqroute-tc.jpg" alt="A circuit branches from a small chip to two possible routes" width="100%" />
+
 M.S. AI capstone on reliable LLM tool calling. After a tool fails, uses the uncertainty of a 7B Qwen model’s retry to decide whether to keep it or call a 14B fallback model.
 
 **Stack:** Python · PyTorch · vLLM · Qwen2.5
@@ -90,6 +93,9 @@ M.S. AI capstone on reliable LLM tool calling. After a tool fails, uses the unce
 <td width="50%" valign="top">
 
 ### Who Did It? — TRACE AI Lab
+
+<img src="./assets/projects/trace-ai-lab.jpg" alt="Two news photo crops, one showing the person carrying a box and one omitting them" width="100%" />
+
 NLP project at Saint Louis University that tests whether vision-language models can identify who performed an action when a news caption leaves that person out, and whether they abstain when the photo and caption provide too little evidence.
 
 **Stack:** Python · FastAPI · Qwen3-VL · Gemma-VL
@@ -102,6 +108,9 @@ NLP project at Saint Louis University that tests whether vision-language models 
 <td width="50%" valign="top">
 
 ### MediTrust
+
+<img src="./assets/projects/meditrust.jpg" alt="A model heart beside colored bars representing prediction explanations" width="100%" />
+
 Explainable cardiovascular risk platform. Per-prediction SHAP explanations and Gemini-generated clinical summaries, served through a FastAPI backend on AWS EC2.
 
 **Stack:** Python · FastAPI · SHAP · Gemini · PostgreSQL · AWS
@@ -114,6 +123,9 @@ Explainable cardiovascular risk platform. Per-prediction SHAP explanations and G
 <td width="50%" valign="top">
 
 ### GunData — Agentic AI
+
+<img src="./assets/projects/gundata.jpg" alt="Wooden dice above a patterned Sankranti game mat" width="100%" />
+
 <!-- TODO: 2 lines on what the agent actually does — its decision loop, the tools it calls, why it's interesting -->
 
 **Stack:** Java · Agentic AI
@@ -126,6 +138,9 @@ Explainable cardiovascular risk platform. Per-prediction SHAP explanations and G
 <td width="50%" valign="top">
 
 ### PhishGuard
+
+<img src="./assets/projects/phishguard.jpg" alt="A magnifying glass spots a suspicious link beside an envelope and shield" width="100%" />
+
 Phishing email detector that classifies malicious intent from raw email text, deployed as an interactive Streamlit app.
 
 **Stack:** Python · scikit-learn · Streamlit
@@ -136,6 +151,9 @@ Phishing email detector that classifies malicious intent from raw email text, de
 <td width="50%" valign="top">
 
 ### SnapTune
+
+<img src="./assets/projects/snaptune.jpg" alt="Sound waves connect a sunset photograph to a vinyl record" width="100%" />
+
 Multimodal recommender that reads the mood of an image and maps it to matching Spotify tracks.
 
 **Stack:** Hugging Face · Spotify API · Streamlit
