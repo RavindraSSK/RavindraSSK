@@ -192,7 +192,7 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RavindraSSK&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RavindraSSK&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph"/>
 
 <br/><br/>
 
