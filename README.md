@@ -71,6 +71,28 @@ Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation
 <tr>
 <td width="50%" valign="top">
 
+### UQRoute-TC
+M.S. AI capstone on reliable LLM tool calling. After a tool fails, uses the uncertainty of a 7B Qwen model’s retry to decide whether to keep it or call a 14B fallback model.
+
+**Stack:** Python · PyTorch · vLLM · Qwen2.5
+
+<a href="https://github.com/RavindraSSK/uqroute-tc"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Who Did It? — TRACE AI Lab
+NLP project at Saint Louis University that tests whether vision-language models can identify who performed an action when a news caption leaves that person out, and whether they abstain when the photo and caption provide too little evidence.
+
+**Stack:** Python · FastAPI · Qwen3-VL · Gemma-VL
+
+<a href="https://ravindrassk.com/ear-demo/index.html"><img src="https://img.shields.io/badge/Live%20Demo-0A66C2?style=for-the-badge" alt="Live Demo"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### MediTrust
 Explainable cardiovascular risk platform. Per-prediction SHAP explanations and Gemini-generated clinical summaries, served through a FastAPI backend on AWS EC2.
 
