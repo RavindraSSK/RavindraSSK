@@ -1,211 +1,63 @@
 <div align="center">
 
-<img src="./ravi-ssk-denoise.svg" alt="Particles denoising into RAVI SSK" width="100%"/>
+<img src="./ravi-ssk-denoise.svg" alt="Animated RAVI SSK wordmark" width="100%" />
 
 # Ravindra Siva Sai Kumar Medicharla
 
-### ML & AI Engineer · Applied AI · LLM Evaluation
+**AI & ML Engineer · LLM Evaluation · Applied Research**
 
-**Building production-ready machine learning systems — from model to deployed endpoint.**
+M.S. candidate in Artificial Intelligence, Saint Louis University · St. Louis, Missouri
 
-<p>
-<img src="https://img.shields.io/badge/M.S.%20Artificial%20Intelligence-Saint%20Louis%20University-003DA5?style=for-the-badge" alt="MS AI"/>
-<img src="https://img.shields.io/badge/Available-December%202026-2EA043?style=for-the-badge" alt="Available Dec 2026"/>
-<img src="https://img.shields.io/badge/St.%20Louis,%20USA-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="St. Louis"/>
-</p>
-
-<p>
-<a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-ravindrassk.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://youtube.com/@ravindrassk"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&style=for-the-badge" alt="Profile views"/>
-<a href="https://ravindrassk.com/analytics"><img src="https://img.shields.io/badge/Live%20Visitor%20Map-6366F1?style=for-the-badge&logo=googleearth&logoColor=white" alt="Live visitor map"/></a>
-</p>
+<a href="https://ravindrassk.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge" alt="Email Ravindra" /></a>
 
 </div>
 
----
+I build and evaluate AI systems that use tools, reason over images and text, and explain their predictions. As an **AI Trainer at Handshake AI**, I design coding-agent evaluations, scoring rubrics, and reproducible tests for multi-step software engineering tasks.
 
-## About
-
-I build machine learning and applied AI systems end to end — training, explainability, serving, and deployment. My work spans deep learning, generative AI, LLM and agent evaluation, explainable AI, and computer vision.
-
-Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation, prompt engineering, and human feedback workflows. I also publish AI guides and whitepapers under **SSK AI Hub™**.
-
-**Open to:** Machine Learning Engineer · Applied AI Engineer · Generative AI Engineer · AI Engineer
-
----
-
-## Tech Stack
-
-<div align="center">
-
-**Languages & Core**
-
-[![My Skills](https://skillicons.dev/icons?i=py,r,ts,js,mysql,postgres&theme=dark)](https://skillicons.dev)
-
-**ML, Deep Learning & GenAI**
-
-[![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark)](https://skillicons.dev)
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-<img src="https://img.shields.io/badge/SHAP-8A2BE2?style=for-the-badge" alt="SHAP"/>
-<img src="https://img.shields.io/badge/RAG%20%26%20Vector%20Search-4B32C3?style=for-the-badge" alt="RAG"/>
-
-**Serving, Infra & Tooling**
-
-[![My Skills](https://skillicons.dev/icons?i=fastapi,docker,kubernetes,aws,azure,vercel,git,github,githubactions,linux,postman,vscode&theme=dark)](https://skillicons.dev)
-
-**Frontend (for ML products)**
-
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark)](https://skillicons.dev)
-
-</div>
-
----
+Open to **ML engineering, applied AI, and LLM evaluation** roles and research collaboration.
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### UQRoute-TC · Reliable LLM tool calling
 
-### UQRoute-TC
-M.S. AI capstone on reliable LLM tool calling. After a tool fails, uses the uncertainty of a 7B Qwen model’s retry to decide whether to keep it or call a 14B fallback model.
+My M.S. capstone uses uncertainty in a Qwen2.5-7B retry to decide whether to keep the tool call or escalate to a 14B model after a failure. The held-out BFCL experiment tested recovery across 304 exposed episodes in the original-prompt condition.
 
-**Stack:** Python · PyTorch · vLLM · Qwen2.5
+Faulted-turn completion improved by **2.75 percentage points** over random routing at the same fallback budget (95% CI +0.51 to +5.27 pp).
 
-<a href="https://github.com/RavindraSSK/uqroute-tc"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
+[Repository](https://github.com/RavindraSSK/uqroute-tc) · [Held-out results](https://github.com/RavindraSSK/uqroute-tc/blob/main/docs/research_track_v1/BFCL_MULTITURN_RECOVERY_RESULTS_V1.md) · [Run the replay demo](https://github.com/RavindraSSK/uqroute-tc#demo-replay-of-verified-held-out-decisions)
 
-</td>
-<td width="50%" valign="top">
+### Who Did It? · TRACE AI Lab
 
-### Who Did It? — TRACE AI Lab
-NLP project at Saint Louis University that tests whether vision-language models can identify who performed an action when a news caption leaves that person out, and whether they abstain when the photo and caption provide too little evidence.
+An NLP project at Saint Louis University that tests whether vision-language models can identify who performed an action when a news caption omits that person. A controlled photo-and-caption benchmark tests Qwen3-VL and Gemma-VL on identifying the actor, attributing the evidence, and abstaining when evidence is missing.
 
-**Stack:** Python · FastAPI · Qwen3-VL · Gemma-VL
+[Try the interactive demo](https://ravindrassk.com/ear-demo/index.html)
 
-<a href="https://ravindrassk.com/ear-demo/index.html"><img src="https://img.shields.io/badge/Live%20Demo-0A66C2?style=for-the-badge" alt="Live Demo"/></a>
+### MediTrust · Explainable ML
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+A student cardiovascular risk project with per-prediction SHAP explanations and retrieval-grounded summaries. The current model card reports **0.958 ROC-AUC** on the 60-record held-out test set.
 
-### MediTrust
-Explainable cardiovascular risk platform. Per-prediction SHAP explanations and Gemini-generated clinical summaries, served through a FastAPI backend on AWS EC2.
+[Repository](https://github.com/RavindraSSK/MediTrust) · [Model card data](https://github.com/RavindraSSK/MediTrust/blob/main/ml/models/model_metadata.json)
 
-**Stack:** Python · FastAPI · SHAP · Gemini · PostgreSQL · AWS
-**Result:** ROC-AUC 0.97
+### More projects
 
-<a href="https://github.com/RavindraSSK/MediTrust"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-<!-- TODO: add live demo URL if deployed, else leave as is -->
+- [Gundata](https://github.com/RavindraSSK/gundata-agentic-ai) · A Java adaptation of a traditional Sankranti dice game that compares rule-based opponents with a Q-learning agent trained through 20,000 self-play episodes.
+- [PhishGuard](https://github.com/RavindraSSK/phishguard-final-project) · A Streamlit phishing-email classifier built with TF-IDF and scikit-learn logistic regression.
+- [SnapTune](https://github.com/RavindraSSK/snaptune-final-project1) · A photo-to-music recommender that combines BLIP image captioning, DistilGPT2 mood inference, and Spotify search.
 
-</td>
-<td width="50%" valign="top">
+## Model Watch · SSK AI Hub™
 
-### GunData — Agentic AI
-<!-- TODO: 2 lines on what the agent actually does — its decision loop, the tools it calls, why it's interesting -->
+I publish AI release coverage, engineering guides, and tools for comparing model capabilities and costs.
 
-**Stack:** Java · Agentic AI
+[AI Model Finder](https://ravindrassk.com/ssk-ai/tools/ai-model-finder) · [Weekly AI news](https://ravindrassk.com/ssk-ai/tech-news) · [Monthly reviews](https://ravindrassk.com/ssk-ai/monthly) · [Site source](https://github.com/RavindraSSK/ravindra-ssk-site)
 
-<a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
+**December 2026 watchlist** · [OpenAI GPT-6.2 Astra and Sol](https://developers.openai.com/api/docs/models) · [Anthropic Claude Opus 5.5 and Sonnet 5.5](https://platform.claude.com/docs/en/models/overview)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+## Tools & Credentials
 
-### PhishGuard
-Phishing email detector that classifies malicious intent from raw email text, deployed as an interactive Streamlit app.
+- **ML and inference** · Python, PyTorch, scikit-learn, Hugging Face Transformers, vLLM
+- **Serving and delivery** · FastAPI, Docker, PostgreSQL, AWS, GitHub Actions, React, Next.js
+- **Credentials and training** · Microsoft Azure AI Engineer Associate (AI-102), NVIDIA DLI, Anthropic AI Fluency and Claude 101
 
-**Stack:** Python · scikit-learn · Streamlit
-
-<a href="https://github.com/RavindraSSK/phishguard-final-project"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-
-</td>
-<td width="50%" valign="top">
-
-### SnapTune
-Multimodal recommender that reads the mood of an image and maps it to matching Spotify tracks.
-
-**Stack:** Hugging Face · Spotify API · Streamlit
-
-<a href="https://github.com/RavindraSSK/snaptune-final-project1"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-
-</td>
-</tr>
-</table>
-
-> **SSK AI Hub™** — my Next.js portfolio and AI publishing platform, live at [ravindrassk.com](https://ravindrassk.com) · [source](https://github.com/RavindraSSK/ravindra-ssk-site)
-
----
-
-## Currently Exploring
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Agentic%20AI-1C3C3C?style=for-the-badge" alt="Agentic AI"/>
-<img src="https://img.shields.io/badge/RAG%20Systems-4B32C3?style=for-the-badge" alt="RAG"/>
-<img src="https://img.shields.io/badge/MCP-D97757?style=for-the-badge" alt="MCP"/>
-<img src="https://img.shields.io/badge/Multimodal%20AI-6E40C9?style=for-the-badge" alt="Multimodal"/>
-<img src="https://img.shields.io/badge/LLM%20Evaluation-0A66C2?style=for-the-badge" alt="LLM Evaluation"/>
-<img src="https://img.shields.io/badge/AI%20Infrastructure-FF9900?style=for-the-badge" alt="AI Infrastructure"/>
-
-</div>
-
----
-
-## Certifications
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Microsoft-Azure%20AI%20Engineer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure AI Engineer"/>
-<img src="https://img.shields.io/badge/NVIDIA-Deep%20Learning%20Institute-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA DLI"/>
-<img src="https://img.shields.io/badge/Anthropic-AI%20Fluency-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic AI Fluency"/>
-<img src="https://img.shields.io/badge/Anthropic-Claude%20101-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude 101"/>
-
-</div>
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=RavindraSSK&show_icons=true&theme=github_dark&hide_border=true&count_private=false" alt="GitHub Stats" height="165"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=RavindraSSK&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RavindraSSK&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&style=for-the-badge" alt="Profile views"/>
-<a href="https://ravindrassk.com/analytics"><img src="https://img.shields.io/badge/Live%20Visitor%20Map-6366F1?style=for-the-badge&logo=googleearth&logoColor=white" alt="Live visitor map"/></a>
-
-</div>
-
----
-
-<div align="center">
-
-## Get In Touch
-
-Open to ML & AI engineering roles starting **December 2026**, and to research or open-source collaboration.
-
-<a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://github.com/RavindraSSK"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-<sub>SSK AI Hub™ · Learn • Build • Innovate</sub>
-
-</div>
+[YouTube](https://youtube.com/@ravindrassk) · [Visitor analytics](https://ravindrassk.com/analytics)
