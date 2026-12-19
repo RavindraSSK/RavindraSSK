@@ -121,15 +121,18 @@ Explainable cardiovascular risk platform. Per-prediction SHAP explanations and G
 </td>
 <td width="50%" valign="top">
 
-### GunData — Agentic AI
+### GunData — Sankranti Dice Game App
 
 <img src="./assets/projects/gundata.jpg" alt="Wooden dice above a patterned Sankranti game mat" width="100%" />
 
-A traditional Sankranti dice game from Andhra Pradesh, rebuilt as a testbed for AI agents: rule-based bots, a tabular reinforcement learning agent, and a function-calling LLM agent with retrieval. Game engine complete; agent layer in progress.
+Flutter mobile game that brings the Telugu village dice game Gundata to your phone. A pure-Dart rules engine runs Classic and Pedda/Chinna Bazar modes with house or rotating banker, against four AI bot personalities. Includes Family Mode for 2–8 players on one phone, live online rooms with a 6-letter code on Firebase, and a festive animated dice reveal. Virtual coins only.
 
-**Stack:** Java · Swing · Reinforcement Learning · LLM Agents
+A companion Java build is a testbed for reinforcement learning and LLM agents.
 
-<a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
+**Stack:** Flutter · Dart · Firebase · Java · AI Agents
+**Status:** Core game and online rooms built · Google Play launch planned
+
+<a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Agent%20Testbed%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Agent testbed code"/></a>
 
 </td>
 </tr>
