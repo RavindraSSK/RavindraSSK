@@ -9,17 +9,17 @@
 **Building production-ready machine learning systems — from model to deployed endpoint.**
 
 <p>
-<img src="https://img.shields.io/badge/M.S.%20Artificial%20Intelligence-Saint%20Louis%20University-003DA5?style=for-the-badge" alt="MS AI"/>
-<img src="https://img.shields.io/badge/Available-Now-2EA043?style=for-the-badge" alt="Available now"/>
+<img src="https://img.shields.io/badge/M.S.%20Artificial%20Intelligence-Saint%20Louis%20University-003DA5?style=for-the-badge&labelColor=6366F1" alt="MS AI"/>
+<img src="https://img.shields.io/badge/Available-Now-2EA043?style=for-the-badge&labelColor=0891B2" alt="Available now"/>
 <img src="https://img.shields.io/badge/St.%20Louis,%20USA-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="St. Louis"/>
 </p>
 
 <p>
-<a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-ravindrassk.com-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-ravindrassk.com-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=A855F7" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://youtube.com/@ravindrassk"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-<img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&style=for-the-badge" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&labelColor=6366F1&style=for-the-badge" alt="Profile views"/>
 <a href="https://ravindrassk.com/analytics"><img src="https://img.shields.io/badge/Live%20Visitor%20Map-6366F1?style=for-the-badge&logo=googleearth&logoColor=white" alt="Live visitor map"/></a>
 </p>
 
