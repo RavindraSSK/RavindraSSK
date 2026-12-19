@@ -81,9 +81,11 @@ Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation
 <img src="https://img.shields.io/badge/TypeScript-22.7%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 22.7%"/>
 <img src="https://img.shields.io/badge/Jupyter%20Notebook-8.3%25-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook 8.3%"/>
 <img src="https://img.shields.io/badge/HTML-8.3%25-E34C26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML 8.3%"/>
+<br/>
 <img src="https://img.shields.io/badge/CSS-5.5%25-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS 5.5%"/>
 <img src="https://img.shields.io/badge/JavaScript-2.9%25-F1E05A?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 2.9%"/>
 <img src="https://img.shields.io/badge/Dart-2.0%25-00B4AB?style=for-the-badge&logo=dart&logoColor=white" alt="Dart 2.0%"/>
+<br/>
 <img src="https://img.shields.io/badge/TeX-1.1%25-3D6117?style=for-the-badge&logo=latex&logoColor=white" alt="TeX 1.1%"/>
 <img src="https://img.shields.io/badge/Java-0.9%25-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 0.9%"/>
 <img src="https://img.shields.io/badge/Other-1.5%25-6E7681?style=for-the-badge" alt="Other 1.5%"/>
