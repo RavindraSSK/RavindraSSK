@@ -132,7 +132,8 @@ A companion Java build is a testbed for reinforcement learning and LLM agents.
 **Stack:** Flutter · Dart · Firebase · Java · AI Agents
 **Status:** Core game and online rooms built · Google Play launch planned
 
-<a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Agent%20Testbed%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Agent testbed code"/></a>
+<a href="https://github.com/RavindraSSK/gundata-app"><img src="https://img.shields.io/badge/App%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="App code"/></a>
+<a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Agent%20Testbed-334155?style=for-the-badge&logo=github&logoColor=white" alt="Agent testbed code"/></a>
 
 </td>
 </tr>
