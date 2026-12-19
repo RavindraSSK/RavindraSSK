@@ -10,7 +10,7 @@
 
 <p>
 <img src="https://img.shields.io/badge/M.S.%20Artificial%20Intelligence-Saint%20Louis%20University-003DA5?style=for-the-badge" alt="MS AI"/>
-<img src="https://img.shields.io/badge/Available-December%202026-2EA043?style=for-the-badge" alt="Available Dec 2026"/>
+<img src="https://img.shields.io/badge/Available-Now-2EA043?style=for-the-badge" alt="Available now"/>
 <img src="https://img.shields.io/badge/St.%20Louis,%20USA-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="St. Louis"/>
 </p>
 
@@ -83,7 +83,7 @@ Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation
 
 <img src="./assets/projects/uqroute-tc.jpg" alt="A circuit branches from a small chip to two possible routes" width="100%" />
 
-M.S. AI capstone on reliable LLM tool calling. After a tool fails, uses the uncertainty of a 7B Qwen model’s retry to decide whether to keep it or call a 14B fallback model.
+M.S. AI capstone: a preregistered study of when escalating a failed LLM tool call to a larger model actually helps. An uncertainty gate on the small model’s retry is tested against matched random referral on BFCL multi-turn faults, and every number in the paper reproduces on CPU.
 
 **Stack:** Python · PyTorch · vLLM · Qwen2.5
 
@@ -114,10 +114,9 @@ NLP project at Saint Louis University that tests whether vision-language models 
 Explainable cardiovascular risk platform. Per-prediction SHAP explanations and Gemini-generated clinical summaries, served through a FastAPI backend on AWS EC2.
 
 **Stack:** Python · FastAPI · SHAP · Gemini · PostgreSQL · AWS
-**Result:** [0.958 ROC-AUC on 60 held-out records](https://github.com/RavindraSSK/MediTrust/blob/main/ml/models/model_metadata.json)
+**Result:** [0.958 test ROC-AUC on 60 held-out patients (UCI Cleveland), 0.903 ± 0.056 in repeated 5-fold CV](https://github.com/RavindraSSK/MediTrust/blob/main/ml/models/model_metadata.json)
 
 <a href="https://github.com/RavindraSSK/MediTrust"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
-<!-- TODO: add live demo URL if deployed, else leave as is -->
 
 </td>
 <td width="50%" valign="top">
@@ -126,9 +125,9 @@ Explainable cardiovascular risk platform. Per-prediction SHAP explanations and G
 
 <img src="./assets/projects/gundata.jpg" alt="Wooden dice above a patterned Sankranti game mat" width="100%" />
 
-<!-- TODO: 2 lines on what the agent actually does — its decision loop, the tools it calls, why it's interesting -->
+A traditional Sankranti dice game from Andhra Pradesh, rebuilt as a testbed for AI agents: rule-based bots, a tabular reinforcement learning agent, and a function-calling LLM agent with retrieval. Game engine complete; agent layer in progress.
 
-**Stack:** Java · Agentic AI
+**Stack:** Java · Swing · Reinforcement Learning · LLM Agents
 
 <a href="https://github.com/RavindraSSK/gundata-agentic-ai"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"/></a>
 
@@ -221,20 +220,11 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=RavindraSSK&show_icons=true&theme=github_dark&hide_border=true&count_private=false" alt="GitHub Stats" height="165"/>
-
-<br/><br/>
-
 <img src="https://streak-stats.demolab.com?user=RavindraSSK&theme=github-dark&hide_border=true" alt="GitHub Streak"/>
 
 <br/><br/>
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=RavindraSSK&theme=github-compact&hide_border=true&area=true" alt="Contribution Activity Graph"/>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&style=for-the-badge" alt="Profile views"/>
-<a href="https://ravindrassk.com/analytics"><img src="https://img.shields.io/badge/Live%20Visitor%20Map-6366F1?style=for-the-badge&logo=googleearth&logoColor=white" alt="Live visitor map"/></a>
 
 </div>
 
@@ -244,7 +234,7 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 
 ## Get In Touch
 
-Open to ML & AI engineering roles starting **December 2026**, and to research or open-source collaboration.
+Open to ML & AI engineering roles **now**, and to research or open-source collaboration.
 
 <a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
