@@ -77,18 +77,18 @@ Currently an **AI Trainer at Handshake AI**, working on LLM and agent evaluation
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Python-46.8%25-3572A5?style=for-the-badge&logo=python&logoColor=white" alt="Python 46.8%"/>
-<img src="https://img.shields.io/badge/TypeScript-22.7%25-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript 22.7%"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-8.3%25-DA5B0B?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook 8.3%"/>
-<img src="https://img.shields.io/badge/HTML-8.3%25-E34C26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML 8.3%"/>
+<img src="https://img.shields.io/badge/Python-46.8%25-3572A5?style=for-the-badge&labelColor=3572A5&logo=python&logoColor=white" alt="Python 46.8%"/>
+<img src="https://img.shields.io/badge/TypeScript-22.7%25-3178C6?style=for-the-badge&labelColor=3178C6&logo=typescript&logoColor=white" alt="TypeScript 22.7%"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-8.3%25-DA5B0B?style=for-the-badge&labelColor=DA5B0B&logo=jupyter&logoColor=white" alt="Jupyter Notebook 8.3%"/>
+<img src="https://img.shields.io/badge/HTML-8.3%25-E34C26?style=for-the-badge&labelColor=E34C26&logo=html5&logoColor=white" alt="HTML 8.3%"/>
 <br/>
-<img src="https://img.shields.io/badge/CSS-5.5%25-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS 5.5%"/>
-<img src="https://img.shields.io/badge/JavaScript-2.9%25-F1E05A?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript 2.9%"/>
-<img src="https://img.shields.io/badge/Dart-2.0%25-00B4AB?style=for-the-badge&logo=dart&logoColor=white" alt="Dart 2.0%"/>
+<img src="https://img.shields.io/badge/CSS-5.5%25-663399?style=for-the-badge&labelColor=663399&logo=css&logoColor=white" alt="CSS 5.5%"/>
+<img src="https://img.shields.io/badge/JavaScript-2.9%25-F1E05A?style=for-the-badge&labelColor=F1E05A&logo=javascript&logoColor=black" alt="JavaScript 2.9%"/>
+<img src="https://img.shields.io/badge/Dart-2.0%25-00B4AB?style=for-the-badge&labelColor=00B4AB&logo=dart&logoColor=white" alt="Dart 2.0%"/>
 <br/>
-<img src="https://img.shields.io/badge/TeX-1.1%25-3D6117?style=for-the-badge&logo=latex&logoColor=white" alt="TeX 1.1%"/>
-<img src="https://img.shields.io/badge/Java-0.9%25-B07219?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 0.9%"/>
-<img src="https://img.shields.io/badge/Other-1.5%25-6E7681?style=for-the-badge" alt="Other 1.5%"/>
+<img src="https://img.shields.io/badge/TeX-1.1%25-3D6117?style=for-the-badge&labelColor=3D6117&logo=latex&logoColor=white" alt="TeX 1.1%"/>
+<img src="https://img.shields.io/badge/Java-0.9%25-B07219?style=for-the-badge&labelColor=B07219&logo=openjdk&logoColor=white" alt="Java 0.9%"/>
+<img src="https://img.shields.io/badge/Other-1.5%25-7C3AED?style=for-the-badge&labelColor=7C3AED" alt="Other 1.5%"/>
 
 <sub>Combined from 14 public and private repositories by code size, December 2026. Other: C++, Shell, CMake, Swift, Kotlin, Docker and more. Forks of other people's code are not counted.</sub>
 
