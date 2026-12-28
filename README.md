@@ -16,7 +16,7 @@
 
 <p>
 <a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-ravindrassk.com-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=A855F7" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/ravindrassk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://youtube.com/@ravindrassk"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 <img src="https://komarev.com/ghpvc/?username=RavindraSSK&label=PROFILE%20VIEWS&color=22d3ee&labelColor=6366F1&style=for-the-badge" alt="Profile views"/>
@@ -263,7 +263,7 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 
 Open to ML & AI engineering roles **now**, and to research or open-source collaboration.
 
-<a href="https://linkedin.com/in/ravindra-ssk-medicharla-45ba44123"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://linkedin.com/in/ravindrassk"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:ravindrassk1304@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://ravindrassk.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://github.com/RavindraSSK"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
