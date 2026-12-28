@@ -200,12 +200,12 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 
 <a href="https://ravindrassk.com"><img src="./assets/website-insights-blue.jpg" alt="Explore ravindrassk.com through tech news, AI tools, fitness, and photography" width="100%" /></a>
 
-- [**Tech News**](https://ravindrassk.com/ssk-ai/tech-news) · Weekly AI briefings and monthly recaps.
-- [**AI Tools**](https://ravindrassk.com/ssk-ai/tools) · Compare models, estimate costs, and track retirements.
+- [**Tech News**](https://sskaihub.ravindrassk.com/tech-news) · Weekly AI briefings and monthly recaps.
+- [**AI Tools**](https://sskaihub.ravindrassk.com/tools) · Compare models, estimate costs, and track retirements.
 - [**Fitness & Health**](https://ravindrassk.com/explore/fitness-health) · Strength training, movement, and recovery.
 - [**Photography**](https://ravindrassk.com/explore/photography) · Photo collections about light, composition, and place.
 
-[Visit ravindrassk.com](https://ravindrassk.com) · [SSK AI Hub™](https://ravindrassk.com/ssk-ai) · [Website source](https://github.com/RavindraSSK/ravindra-ssk-site)
+[Visit ravindrassk.com](https://ravindrassk.com) · [SSK AI Hub™](https://sskaihub.ravindrassk.com) · [Website source](https://github.com/RavindraSSK/ravindra-ssk-site)
 
 </td>
 </tr>
@@ -224,7 +224,7 @@ Multimodal recommender that reads the mood of an image and maps it to matching S
 <img src="https://img.shields.io/badge/LLM%20Evaluation-0A66C2?style=for-the-badge" alt="LLM Evaluation"/>
 <img src="https://img.shields.io/badge/AI%20Infrastructure-FF9900?style=for-the-badge" alt="AI Infrastructure"/>
 
-**Model tracking** · [OpenAI GPT models](https://developers.openai.com/api/docs/models) · [Anthropic Claude models](https://platform.claude.com/docs/en/models/overview) · [SSK AI Model Finder](https://ravindrassk.com/ssk-ai/tools/ai-model-finder)
+**Model tracking** · [OpenAI GPT models](https://developers.openai.com/api/docs/models) · [Anthropic Claude models](https://platform.claude.com/docs/en/models/overview) · [SSK AI Model Finder](https://sskaihub.ravindrassk.com/tools/ai-model-finder)
 
 </div>
 
